@@ -21,6 +21,20 @@ jobs:
             dist/snake.svg
             dist/snake-dark.svg?palette=github-dark
 
+      - name: Create portfolio-themed snake
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from xml.etree import ElementTree
+          source = Path("dist/snake-dark.svg")
+          svg = source.read_text(encoding="utf-8")
+          for old, new in {"#1b1f230a":"#5f5f5f30","purple":"#d95d39","#161b22":"#1c1c1c","#01311f":"#343434","#034525":"#525252","#0f6d31":"#898989","#00c647":"#d4d4d4"}.items():
+              svg = svg.replace(old, new)
+          ElementTree.fromstring(svg)
+          Path("dist/snake-portfolio.svg").write_text(svg, encoding="utf-8")
+          PY
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: snake-output
