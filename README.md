@@ -39,7 +39,7 @@ I like solving difficult problems, understanding the system behind them, and tur
 
 ## Skill tree
 
-<div align="center"><img src="assets/arcade-skill-tree.svg" width="100%" alt="My core capabilities: frontend, backend, data and DevOps, and applied AI"/></div>
+<div align="center"><img src="assets/arcade-capability-map.svg" width="100%" alt="My core capabilities: frontend, backend, data and DevOps, and applied AI"/></div>
 
 <div align="center">
   <p><b>Languages</b></p>
