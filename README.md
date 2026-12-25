@@ -9,7 +9,20 @@
 
 > I like making the things I wish existed.
 
-I'm Vishnu. Usually in a rabbit hole involving **AI, full-stack apps, or backend systems**. Based in Mumbai, studying Computer Engineering ('27) and learning by shipping projects.
+## ◢ Player profile
+
+```ts
+const vishnu = {
+  username: "gundpa45",
+  role: "Full-stack & backend developer",
+  university: "LTCE · Computer Engineering '27",
+  location: "Mumbai, India",
+  currentlyBuilding: ["Shortify", "vrtrace"],
+  availableFrom: "June 2027"
+};
+```
+
+Usually in a rabbit hole involving **AI, full-stack apps, or backend systems**. Previously, I worked on workforce management and reporting tools at GameChange Energy. Now I learn by building and shipping my own projects.
 
 ## ◢ Things I've built
 
@@ -21,7 +34,9 @@ I'm Vishnu. Usually in a rabbit hole involving **AI, full-stack apps, or backend
 
 <sub>↗ More experiments: [Journey Junkies](https://github.com/gundpa45/Journey-Jounkies) · [Prep Wise](https://github.com/gundpa45/Prep_Wise) · [All repositories](https://github.com/gundpa45?tab=repositories)</sub>
 
-## ◢ My toolkit
+## ◢ Skill tree
+
+<div align="center"><img src="assets/redshift-skill-tree.svg" width="100%" alt="Animated skill tree: frontend, backend, data and DevOps, applied AI"/></div>
 
 <div align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" title="TypeScript" height="36" width="36" />
