@@ -25,10 +25,10 @@ Usually in a rabbit hole involving **AI, full-stack apps, or backend systems**. 
 ## You ideate, I build
 
 <div align="center">
-  <a href="https://github.com/gundpa45/Shoritfy"><img src="assets/sync-shortify-animated.svg" width="100%" alt="Shortify — animated AI video editing timeline"/></a>
-  <a href="https://github.com/gundpa45/Velo"><img src="assets/sync-velo-animated.svg" width="48%" alt="Velo — animated prompt-to-application code editor"/></a>
-  <a href="https://github.com/gundpa45/Journey-Jounkies"><img src="assets/sync-journey-animated.svg" width="48%" alt="Journey Junkies — animated travel map and itinerary platform"/></a>
-  <a href="https://github.com/gundpa45/vrtrace"><img src="assets/sync-vrtrace-animated.svg" width="100%" alt="vrtrace — animated AI request tracing and token-cost flow"/></a>
+  <a href="https://github.com/gundpa45/Shoritfy"><img src="assets/sync-shortify-panel.svg" width="100%" alt="Shortify — animated AI video editing timeline"/></a>
+  <a href="https://github.com/gundpa45/Velo"><img src="assets/sync-velo-panel.svg" width="48%" alt="Velo — animated prompt-to-application code editor"/></a>
+  <a href="https://github.com/gundpa45/Journey-Jounkies"><img src="assets/sync-journey.webp" width="48%" alt="Journey Junkies — travel discovery and itinerary platform"/></a>
+  <a href="https://github.com/gundpa45/vrtrace"><img src="assets/sync-vrtrace-panel.svg" width="100%" alt="vrtrace — animated AI request tracing and token-cost flow"/></a>
 </div>
 
 <sub>Open a project card to see its source. [More work on my portfolio](https://portfolio-gundpa.vercel.app/#projects) · [All repositories](https://github.com/gundpa45?tab=repositories)</sub>
