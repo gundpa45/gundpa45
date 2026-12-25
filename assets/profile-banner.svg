@@ -1,49 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="344" viewBox="0 0 1200 344" role="img" aria-labelledby="title desc">
-  <title id="title">Vishnu Rathod — software engineer</title>
-  <desc id="desc">Builder of full-stack and AI applications. Abstract diagram of interface, API, and workflow.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0B1325"/><stop offset="1" stop-color="#142D38"/></linearGradient>
-    <linearGradient id="line" x1="0%" y1="0%" x2="100%" y2="0%"><stop stop-color="#4DD9C0"/><stop offset="1" stop-color="#79A6FF"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8DA2B8" stroke-opacity=".09"/></pattern>
-  </defs>
-  <rect x="1" y="1" width="1198" height="342" rx="22" fill="url(#bg)" stroke="#496276"/>
-  <rect x="2" y="2" width="1196" height="340" rx="21" fill="url(#grid)"/>
-  <path d="M44 31h76" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
-  <g font-family="system-ui,Segoe UI,Arial,sans-serif">
-    <text x="51" y="72" font-size="17" letter-spacing="3" font-weight="700" fill="#89F3D9">DEVELOPER / ENGINEERING</text>
-    <text x="48" y="139" font-size="63" letter-spacing="-2" font-weight="800" fill="#F4F7FF">Vishnu Rathod</text>
-    <text x="51" y="180" font-size="26" font-weight="600" fill="#C7D7EB">Full-stack · Backend · Applied AI</text>
-    <text x="51" y="226" font-size="20" fill="#A8BFD1">I build software that turns complex work</text>
-    <text x="51" y="253" font-size="20" fill="#A8BFD1">into simple, useful workflows.</text>
-    <g transform="translate(51 283)">
-      <rect width="226" height="35" rx="8" fill="#173E41" stroke="#4DD9C0" stroke-opacity=".6"/>
-      <circle cx="17" cy="17.5" r="4.5" fill="#89F3D9"/>
-      <text x="30" y="23" font-size="15" font-weight="600" fill="#BBF8E9">2027 ENGINEERING GRAD</text>
-    </g>
-  </g>
-  <g transform="translate(765 46)" font-family="system-ui,Segoe UI,Arial,sans-serif">
-    <rect width="385" height="252" rx="17" stroke="#7791A9" stroke-opacity=".55" fill="#0B1929" fill-opacity=".78"/>
-    <text x="22" y="32" fill="#8DA5BF" font-size="12" font-weight="700" letter-spacing="2">HOW I THINK</text>
-    <path d="M53 61v154" stroke="#284C5B" stroke-width="3" fill="none"/>
-    <g transform="translate(24 54)">
-      <rect width="58" height="50" rx="9" fill="#164046" stroke="#4DD9C0"/>
-      <rect x="12" y="12" width="34" height="25" rx="3" fill="none" stroke="#89F3D9" stroke-width="2"/>
-      <path d="M12 19h34M22 32l-4-4 4-4M36 24l4 4-4 4" stroke="#89F3D9" stroke-width="1.6" fill="none" stroke-linecap="round"/>
-      <text x="77" y="20" font-size="17" font-weight="700" fill="#F3F7FF">Interface</text>
-      <text x="77" y="39" font-size="13" fill="#A8BFD1">Make it usable.</text>
-    </g>
-    <g transform="translate(24 116)">
-      <rect width="58" height="50" rx="9" fill="#1A344A" stroke="#79A6FF"/>
-      <path d="M24 16l-10 9 10 9M34 16l10 9-10 9" stroke="#9EC1FF" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="77" y="20" font-size="17" font-weight="700" fill="#F3F7FF">Backend</text>
-      <text x="77" y="39" font-size="13" fill="#A8BFD1">Make it reliable.</text>
-    </g>
-    <g transform="translate(24 178)">
-      <rect width="58" height="50" rx="9" fill="#263546" stroke="#F0BB74"/>
-      <path d="M16 13v24M42 13v24M16 25h26" stroke="#F0BB74" stroke-width="1.9" fill="none" stroke-linecap="round"/>
-      <circle cx="16" cy="13" r="3.5" fill="#F0BB74"/><circle cx="16" cy="37" r="3.5" fill="#F0BB74"/><circle cx="42" cy="13" r="3.5" fill="#F0BB74"/><circle cx="42" cy="37" r="3.5" fill="#F0BB74"/>
-      <text x="77" y="20" font-size="17" font-weight="700" fill="#F3F7FF">Automation</text>
-      <text x="77" y="39" font-size="13" fill="#A8BFD1">Make repetitive work disappear.</text>
-    </g>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="158" viewBox="0 0 900 158" role="img" aria-labelledby="title desc">
+<title id="title">Vishnu Rathod | gundpa45</title><desc id="desc">Animated midnight rose developer terminal. Full-stack, backend and AI.</desc>
+<defs><linearGradient id="bg"><stop stop-color="#17111f"/><stop offset="1" stop-color="#271b32"/></linearGradient><linearGradient id="pink"><stop stop-color="#f7b3cb"/><stop offset="1" stop-color="#c6a3ff"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#b69dd0" stroke-opacity=".08"/></pattern></defs>
+<rect x="1" y="1" width="898" height="156" rx="13" fill="url(#bg)" stroke="#59445d"/><rect x="2" y="2" width="896" height="154" rx="12" fill="url(#grid)"/>
+<path d="M10 156H890" stroke="url(#pink)" stroke-width="3"/>
+<circle cx="25" cy="21" r="4" fill="#f681a5"/><circle cx="40" cy="21" r="4" fill="#f6d28a"/><circle cx="55" cy="21" r="4" fill="#a2e4c7"/>
+<text x="72" y="25" font-family="ui-monospace,Consolas,monospace" font-size="11" letter-spacing="1" fill="#b8a8c7">gundpa45 / developer.exe</text>
+<text x="27" y="69" font-family="system-ui,Segoe UI,sans-serif" font-size="33" font-weight="750" fill="#fff5fb">Vishnu Rathod</text>
+<text x="28" y="99" font-family="ui-monospace,Consolas,monospace" font-size="15" fill="#f7b3cb">Full-stack · Backend · Applied AI</text>
+<rect x="28" y="116" width="9" height="9" rx="2" fill="#a2e4c7"><animate attributeName="opacity" values="1;.35;1" dur="2.5s" repeatCount="indefinite"/></rect>
+<text x="47" y="125" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#cbbdd6">BUILDING IN PUBLIC / MUMBAI / CLASS OF '27</text>
+<g transform="translate(749 79)"><circle r="57" fill="#201628" stroke="#604467"/><circle r="44" fill="none" stroke="#8d658e" stroke-dasharray="3 5"/><circle r="30" fill="none" stroke="#f7b3cb" opacity=".46"/><g><circle r="49" fill="none" stroke="#c6a3ff" stroke-width="1.5" stroke-dasharray="32 276"/><circle cx="49" r="4" fill="#f7b3cb"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/></g><path d="M-12 -7L-22 0l10 7M12 -7l10 7-10 7M4 -15L-4 15" fill="none" stroke="#f7b3cb" stroke-width="3" stroke-linecap="round"/></g>
+<path d="M815 119h56M815 109h36" stroke="#82648d" stroke-width="2" opacity=".7"/>
+<g fill="#f7b3cb"><path d="M646 27l3 6 6 3-6 3-3 6-3-6-6-3 6-3Z" opacity=".55"><animate attributeName="opacity" values=".2;.9;.2" dur="3s" repeatCount="indefinite"/></path><path d="M858 40l2 4 4 2-4 2-2 4-2-4-4-2 4-2Z" opacity=".75"><animate attributeName="opacity" values=".8;.2;.8" dur="4s" repeatCount="indefinite"/></path></g>
 </svg>
