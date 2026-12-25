@@ -78,8 +78,8 @@ Previously, I worked as a **Software Developer Intern at GameChange Energy**, de
 ## ◇ 04 / GitHub pulse
 
 <div align="center">
-  <a href="https://github.com/gundpa45?tab=overview"><img src="https://streak-stats.demolab.com/?user=gundpa45&amp;theme=dracula&amp;hide_border=true&amp;background=17111F&amp;ring=F7B3CB&amp;fire=F7B3CB&amp;currStreakLabel=F7B3CB&amp;stroke=41334B" width="58%" alt="Live GitHub contribution count, current streak, longest streak"/></a>
-  <a href="https://github.com/gundpa45?tab=repositories"><img src="https://raw.githubusercontent.com/gundpa45/gundpa45/languages-output/languages.svg" width="37%" alt="GitHub repository language breakdown"/></a>
+  <a href="https://github.com/gundpa45?tab=overview"><img src="https://streak-stats.demolab.com/?user=gundpa45&amp;theme=dracula&amp;hide_border=true&amp;background=17111F&amp;ring=F7B3CB&amp;fire=F7B3CB&amp;currStreakLabel=F7B3CB&amp;stroke=41334B" height="165" alt="Live GitHub contribution count, current streak, longest streak"/></a>
+  <a href="https://github.com/gundpa45?tab=repositories"><img src="https://raw.githubusercontent.com/gundpa45/gundpa45/languages-output/languages.svg" height="165" alt="GitHub repository language breakdown"/></a>
 </div>
 
 ## 🐍 05 / Contribution arcade
