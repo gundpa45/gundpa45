@@ -2,7 +2,7 @@ name: Generate languages card
 
 on:
   schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+    - cron: "0 */12 * * *"
 
   workflow_dispatch:
 
@@ -26,6 +26,24 @@ jobs:
           path: dist/languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+
+      - name: Create portfolio-themed languages card
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          from xml.etree import ElementTree
+          svg = Path("dist/languages.svg").read_text(encoding="utf-8")
+          colors = {"#ff6e96":"#f0f0f0","#f8f8f2":"#a3a3a3","#e4e2e2":"#2a2a2a","#282a36":"#1c1c1c"}
+          palette = ["#d95d39","#d4d4d4","#898989","#e0e0e0","#525252"]
+          progress_colors = re.findall(r'<rect\b[^>]*data-testid="lang-progress"[^>]*\bfill="(#[0-9a-fA-F]{6})"', svg)
+          for idx, old in enumerate(progress_colors):
+              colors.setdefault(old.lower(), palette[idx % len(palette)])
+          svg = re.sub(r'#[0-9a-fA-F]{6}\b', lambda match: colors.get(match.group(0).lower(), match.group(0)), svg)
+          ElementTree.fromstring(svg)
+          Path("dist/languages-portfolio.svg").write_text(svg, encoding="utf-8")
+          PY
 
       - name: push languages.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
