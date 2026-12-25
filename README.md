@@ -26,8 +26,7 @@ Usually in a rabbit hole involving **AI, full-stack apps, or backend systems**. 
 
 <div align="center">
   <a href="https://github.com/gundpa45/Shoritfy"><img src="assets/sync-shortify-panel.svg" width="100%" alt="Shortify — animated AI video editing timeline"/></a>
-  <a href="https://github.com/gundpa45/Velo"><img src="assets/sync-velo-panel.svg" width="48%" alt="Velo — animated prompt-to-application code editor"/></a>
-  <a href="https://github.com/gundpa45/Journey-Jounkies"><img src="assets/sync-journey.webp" width="48%" alt="Journey Junkies — travel discovery and itinerary platform"/></a>
+  <a href="https://github.com/gundpa45/Velo"><img src="assets/sync-velo-panel.svg" width="49%" alt="Velo — animated prompt-to-application code editor"/></a><img src="assets/sync-project-gap.svg" width="2%" height="1" alt=""/><a href="https://github.com/gundpa45/Journey-Jounkies"><img src="assets/sync-journey-panel.svg" width="49%" alt="Journey Junkies — animated travel map and itinerary interface"/></a>
   <a href="https://github.com/gundpa45/vrtrace"><img src="assets/sync-vrtrace-panel-aligned.svg" width="100%" alt="vrtrace — animated AI request tracing and token-cost flow"/></a>
 </div>
 
