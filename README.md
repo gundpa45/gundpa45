@@ -1,46 +1,43 @@
-<!-- Midnight Rose — custom profile edition. Existing GIFs and generated contribution art retained. -->
+<!-- DEV ARCADE / experimental profile concept. Original assets on main are preserved. -->
 <div align="center">
-  <img src="assets/profile-banner.svg" width="100%" alt="Vishnu Rathod — animated developer terminal" />
-  <br />
-  <a href="https://portfolio-gundpa.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-17111F?style=for-the-badge&amp;logo=vercel&amp;logoColor=F7B3CB" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/vishnu-rathod-9262a724a/"><img src="https://img.shields.io/badge/LINKEDIN-17111F?style=for-the-badge&amp;logo=linkedin&amp;logoColor=C6A3FF" alt="LinkedIn"/></a>
-  <a href="https://x.com/Vishnu_718"><img src="https://img.shields.io/badge/X-17111F?style=for-the-badge&amp;logo=x&amp;logoColor=F7B3CB" alt="X"/></a>
+  <img src="assets/arcade-hero.svg" width="100%" alt="Vishnu Rathod's animated developer arcade: a neon city and a programmer at a workstation. Full-stack, backend and AI. Class of 2027." />
+  <br/>
+  <a href="https://portfolio-gundpa.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0B1725?style=for-the-badge&amp;logo=vercel&amp;logoColor=45EAD1" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/vishnu-rathod-9262a724a/"><img src="https://img.shields.io/badge/LINKEDIN-0B1725?style=for-the-badge&amp;logo=linkedin&amp;logoColor=E8C879" alt="LinkedIn"/></a>
+  <a href="https://x.com/Vishnu_718"><img src="https://img.shields.io/badge/X-0B1725?style=for-the-badge&amp;logo=x&amp;logoColor=84ACFF" alt="X"/></a>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=gundpa45.gundpa45" alt="Profile views"/>
+  <br/><br/>
+  <a href="#mission-select">Projects</a> · <a href="#skill-tree">Skills</a> · <a href="#live-telemetry">GitHub stats</a> · <a href="#contribution-arcade">Snake arcade</a>
 </div>
+
+## Player profile
+
+```ts
+const vishnu = {
+  role: "Full-stack & backend developer",
+  university: "LTCE · Computer Engineering '27",
+  location: "Mumbai, India",
+  currentlyBuilding: ["Shortify", "vrtrace"],
+  availableFrom: "June 2027"
+};
+```
+
+I work on **AI-powered applications, reliable backend workflows and full-stack products**. At GameChange Energy, I developed workforce management features, role-based access, reporting and workflow automation.
+
+I like solving difficult problems, understanding the system behind them, and turning prototypes into something people can use.
+
+## Mission select
 
 <div align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExanN2cW9mZmIwNGVzdXk4Y2JqbmZ1bXkzeW9tMHVyYWJhMmV3Mjl3cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/q0K9aETJOF1vCBVlfE/giphy.gif" alt="Vishnu's original anime hero animation" width="100%"/>
+  <a href="https://github.com/gundpa45/Shoritfy"><img src="assets/arcade-shortify.svg" width="48%" alt="Shortify: asynchronous AI media workflows with Python, Node.js and FFmpeg"/></a>
+  <a href="https://github.com/gundpa45/Velo"><img src="assets/arcade-velo.svg" width="48%" alt="Velo: AI code generation using Next.js, tRPC and E2B sandboxes"/></a>
+  <a href="https://github.com/gundpa45/vrtrace"><img src="assets/arcade-vrtrace.svg" width="48%" alt="vrtrace: TypeScript AI tracing and token-cost library on npm"/></a>
+  <a href="https://github.com/gundpa45/Journey-Jounkies"><img src="assets/arcade-journey.svg" width="48%" alt="Journey Junkies: travel discovery platform with React, Express and MongoDB"/></a>
 </div>
 
-## ⌖ 01 / About me
+<div align="center"><sub>SELECT A MISSION TO INSPECT THE REPOSITORY</sub></div>
 
-<img align="right" src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3VibGRsdXpheXZxaXFrMnRlaTQ0aXhscTVzN3hjMnEyNHpmdHl2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SnVZO1N0Wo6u4/giphy.gif" width="36%" alt="Original animated anime scene" />
-
-**Hi, I'm Vishnu 👋**  
-I build software that connects intelligent systems with practical problems.
-
-- 🎓 Computer Engineering '27 · LTCE, Mumbai
-- ⚡ Full-stack, backend and AI-powered applications
-- 🔭 Currently building Shortify and vrtrace
-- 🛠️ Exploring reliable AI workflows and system design
-- 🟢 Open to graduate software roles from June 2027
-
-Previously, I worked as a **Software Developer Intern at GameChange Energy**, developing workforce management, role-based access and reporting features.
-
-<br clear="both"/>
-
-## ◈ 02 / Project showcase
-
-<div align="center">
-  <a href="https://github.com/gundpa45/Shoritfy"><img src="assets/project-shortify.svg" width="48%" alt="Shortify — AI video clipping; Python, Node.js and FFmpeg"/></a>
-  <a href="https://github.com/gundpa45/Velo"><img src="assets/project-velo.svg" width="48%" alt="Velo — AI code generation; Next.js, tRPC and E2B"/></a>
-  <a href="https://github.com/gundpa45/vrtrace"><img src="assets/project-vrtrace.svg" width="48%" alt="vrtrace — AI request tracing and token costs; TypeScript and npm"/></a>
-  <a href="https://github.com/gundpa45/Journey-Jounkies"><img src="assets/project-journey.svg" width="48%" alt="Journey Junkies — travel discovery; React, Express and MongoDB"/></a>
-</div>
-
-<sub>Click any project to explore the source code and documentation.</sub>
-
-## ⌘ 03 / Tech arsenal
+## Skill tree
 
 <div align="center">
   <p><b>Languages</b></p>
@@ -75,30 +72,42 @@ Previously, I worked as a **Software Developer Intern at GameChange Energy**, de
   <p><b>Applied AI:</b> LLM APIs · RAG · Faster-Whisper · FFmpeg · Ollama</p>
 </div>
 
-## ◇ 04 / GitHub pulse
+## Live telemetry
 
 <div align="center">
-  <a href="https://github.com/gundpa45?tab=overview"><img src="https://streak-stats.demolab.com/?user=gundpa45&amp;theme=dracula&amp;hide_border=true&amp;background=17111F&amp;ring=F7B3CB&amp;fire=F7B3CB&amp;currStreakLabel=F7B3CB&amp;stroke=41334B" height="165" alt="Live GitHub contribution count, current streak, longest streak"/></a>
-  <a href="https://github.com/gundpa45?tab=repositories"><img src="https://raw.githubusercontent.com/gundpa45/gundpa45/languages-output/languages.svg" height="165" alt="GitHub repository language breakdown"/></a>
+  <a href="https://github.com/gundpa45?tab=overview"><img src="https://streak-stats.demolab.com/?user=gundpa45&amp;theme=dracula&amp;hide_border=true&amp;background=0B1725&amp;ring=45EAD1&amp;fire=E8C879&amp;currStreakLabel=45EAD1&amp;stroke=34586E&amp;sideNums=E8C879&amp;currStreakNum=45EAD1&amp;sideLabels=9ABCCB&amp;dates=9ABCCB" height="165" alt="Live GitHub total contributions, current and longest streak"/></a>
+  <a href="https://github.com/gundpa45?tab=repositories"><img src="https://raw.githubusercontent.com/gundpa45/gundpa45/languages-output/languages.svg" height="165" alt="Automatically generated repository language breakdown"/></a>
 </div>
 
-## 🐍 05 / Contribution arcade
+## Contribution arcade
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/gundpa45/gundpa45/snake-output/snake.svg" width="100%" alt="Animated snake eating GitHub contribution squares"/>
-  <sub>While I build, the snake eats my contribution graph.</sub>
+  <img src="https://raw.githubusercontent.com/gundpa45/gundpa45/snake-output/snake.svg" width="100%" alt="Animated contribution snake"/>
+  <br/>
+  <sub>INSERT COIN · WATCH THE CONTRIBUTION SNAKE</sub>
 </div>
 
-## ✦ 06 / Milestones
+## Achievements unlocked
 
-- 🏆 Winner, Pivot Ideathon
-- 🏅 Finalist, BNB Chain Mumbai Hackathon (Web3)
-- 💻 Software Developer Intern, GameChange Energy · Mar–Jun 2026
+| Badge | Milestone |
+| :---: | :--- |
+| 🛠️ | **Software Developer Intern**, GameChange Energy · Mar–Jun 2026 |
+| 🏆 | **Winner**, Pivot Ideathon |
+| ✨ | **Finalist**, BNB Chain Mumbai Hackathon (Web3) |
 
----
+## Anime intermission
 
 <div align="center">
-<code>while (curious) { build(); learn(); improve(); }</code>
-<br/><br/>
-<a href="https://portfolio-gundpa.vercel.app/">Explore my portfolio ↗</a> · <a href="https://www.linkedin.com/in/vishnu-rathod-9262a724a/">Let's connect ↗</a>
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExanN2cW9mZmIwNGVzdXk4Y2JqbmZ1bXkzeW9tMHVyYWJhMmV3Mjl3cCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/q0K9aETJOF1vCBVlfE/giphy.gif" width="48%" alt="Original anime hero animation"/>
+  <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3VibGRsdXpheXZxaXFrMnRlaTQ0aXhscTVzN3hjMnEyNHpmdHl2MSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/SnVZO1N0Wo6u4/giphy.gif" width="48%" alt="Original animated anime scene"/>
+</div>
+
+## Save point
+
+<div align="center">
+  <b>Build. Learn. Repeat.</b>
+  <br/>
+  <sub>Beyond the pixels, I care about making good software.</sub>
+  <br/><br/>
+  <a href="https://portfolio-gundpa.vercel.app/">Portfolio ↗</a> · <a href="https://www.linkedin.com/in/vishnu-rathod-9262a724a/">Connect ↗</a> · <a href="https://github.com/gundpa45?tab=repositories">Repositories ↗</a>
 </div>
