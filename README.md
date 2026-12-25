@@ -1,6 +1,6 @@
 <!-- REDSHIFT / an original animated graphic-novel style developer profile. -->
 <div align="center">
-  <img src="assets/redshift-cover-cinematic.svg" width="100%" alt="Gundpa45 — Vishnu Rathod, Redshift: an animated original comic-inspired rooftop city scene"/>
+  <img src="assets/redshift-cover-anime.webp" width="100%" alt="Gundpa45 — Vishnu Rathod, Redshift: cinematic animated anime cover"/>
   <br/>
   <a href="https://portfolio-gundpa.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_PORTFOLIO-E65037?style=for-the-badge&amp;logo=vercel&amp;logoColor=FCE1C4" alt="Explore portfolio"/></a>
   <a href="https://www.linkedin.com/in/vishnu-rathod-9262a724a/"><img src="https://img.shields.io/badge/LINKEDIN-1B1518?style=for-the-badge&amp;logo=linkedin&amp;logoColor=F48156" alt="LinkedIn"/></a>
