@@ -61,10 +61,10 @@ Usually in a rabbit hole involving **AI, full-stack apps, or backend systems**. 
 
 <div align="center">
   <a href="https://github.com/gundpa45?tab=overview"><img src="https://streak-stats.demolab.com/?user=gundpa45&amp;theme=dark&amp;background=1C1C1C&amp;ring=D95D39&amp;fire=D95D39&amp;currStreakLabel=D95D39&amp;stroke=2A2A2A&amp;sideNums=F0F0F0&amp;currStreakNum=F0F0F0&amp;sideLabels=A3A3A3&amp;dates=737373&amp;border=2A2A2A" height="165" alt="Live GitHub contribution total and streaks"/></a>
-  <img src="assets/sync-languages-preview.svg" height="165" alt="Most-used languages, styled to match my portfolio"/>
+  <img src="https://raw.githubusercontent.com/gundpa45/gundpa45/languages-output/languages-portfolio.svg" height="165" alt="Most-used languages, styled to match my portfolio"/>
   <br/><br/>
-  <img src="assets/sync-snake-preview.svg" width="100%" alt="Animated contribution snake in the portfolio's charcoal and orange palette"/>
-  <sub>Preview uses the latest available contribution and language graphics; automated refresh will be connected before publication.</sub>
+  <img src="https://raw.githubusercontent.com/gundpa45/gundpa45/snake-output/snake-portfolio.svg" width="100%" alt="Animated contribution snake in the portfolio's charcoal and orange palette"/>
+  <sub>Language breakdown and contribution snake refresh automatically.</sub>
 </div>
 
 ## After hours
